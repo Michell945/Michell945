@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Michell945/Michell945** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👉 Sobre mí
 
-Here are some ideas to get you started:
+Soy estudiante de Ingeniería Informática. Me apasiona la tecnología, el aprendizaje constante, actualmente me encuentro fortaleciendo mis conocimientos en programación, bases de datos y desarrollo web, con el objetivo de crecer profesionalmente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Intereses
+- Desarrollo web y aplicaciones
+- Innovación tecnológica
+- Aprendizaje de nuevas herramientas y lenguajes
+- Trabajo en proyectos colaborativos
+
+💻 Tecnologías y frameworks que estoy aprendiendo
+
+-Lenguajes: JavaScript, TypeScript, Java, c++ 
+
+-Frameworks: Angular, Node.js, Express  
+
+-Bases de datos:MongoDB, MySQL  
+
+📫 Contáctame
+- ✉️ Email: Michellmunoz345@gmail.com
+- 💼 LinkedIn:www.linkedin.com/in/michel-yepez-desarrolladorweb
+- 🐙 GitHub: https://github.com/dashboard
+
