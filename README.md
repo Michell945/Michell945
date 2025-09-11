@@ -19,5 +19,5 @@ Soy estudiante de Ingeniería Informática. Me apasiona la tecnología, el apren
 📫 Contáctame
 - ✉️ Email: Michellmunoz345@gmail.com
 - 💼 LinkedIn:www.linkedin.com/in/michel-yepez-desarrolladorweb
-- 🐙 GitHub: https://github.com/dashboard
+- 🐙 GitHub: https://github.com/Michell945
 
