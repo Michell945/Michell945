@@ -7,7 +7,6 @@ Soy estudiante de Ingeniería Informática. Me apasiona la tecnología, el apren
 - Desarrollo web y aplicaciones
 - Innovación tecnológica
 - Aprendizaje de nuevas herramientas y lenguajes
-- Trabajo en proyectos colaborativos
 
 💻 Tecnologías y frameworks que estoy aprendiendo
 
